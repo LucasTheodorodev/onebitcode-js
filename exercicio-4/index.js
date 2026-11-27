@@ -13,6 +13,6 @@ while (continuar === "Sim") {
 
 alert(
   "Turista: " + turista +
-  "\nQuantidade de cidades visitadas: " + contagem + 
-  "\nCidades visitadas:\n" + cidades
+  "\nQuantidade de Cidades Visitadas: " + contagem + 
+  "\nCidades Visitadas:\n" + cidades
 )
