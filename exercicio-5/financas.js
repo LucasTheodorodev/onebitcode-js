@@ -18,7 +18,7 @@ do {
       saldo -= prompt("Informe o valor a ser removido")
       break
     case "3":
-      alert("Saindo...")
+      alert("Encerrando...")
       break
     default:
       alert("Entrada inválida...")
